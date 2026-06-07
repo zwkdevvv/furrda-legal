@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Furrda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.8;
+            color: #1A1A1A;
+            background: #F5F0E4;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 20px;
+            padding: 50px;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 24px;
+            color: #1A7A6E;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .header {
+            margin-bottom: 40px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-size: 34px;
+            font-weight: 700;
+            color: #1A1A1A;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .effective-date {
+            font-size: 14px;
+            color: #9E9E9E;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-top: 40px;
+            margin-bottom: 14px;
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: #6B6B6B;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: #6B6B6B;
+            font-size: 15px;
+        }
+
+        strong {
+            color: #1A1A1A;
+        }
+
+        .section {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #1A7A6E;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 56px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            text-align: center;
+            color: #9E9E9E;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 32px 24px;
+                margin: 20px auto;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">&larr; Back</a>
+
+        <div class="header">
+            <h1>Privacy Policy</h1>
+            <p class="effective-date">Effective June 7, 2026</p>
+        </div>
+
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>Furrda ("we," "our," or "us") is a pet health tracking app for iOS. This Privacy Policy explains what
+                information we collect when you use Furrda, how we use it, and the choices you have.</p>
+            <p>By using Furrda, you agree to the practices described in this policy. If you do not agree, please do not
+                use the app.</p>
+        </div>
+
+        <div class="section">
+            <h2>Information We Collect</h2>
+            <p>We collect only the information you actively provide while using Furrda:</p>
+            <ul>
+                <li><strong>Account information</strong> — your name and email address, provided via Apple Sign In.</li>
+                <li><strong>Pet profiles</strong> — name, species (dog or cat), breed, birthday, and weight.</li>
+                <li><strong>Health logs</strong> — entries you create for food, water, bathroom habits, activity,
+                    medications, and weight. Each log includes the category, any details you select (e.g., portion size,
+                    activity level), and the time you recorded it.</li>
+                <li><strong>Medications</strong> — medication names, doses, and schedules you configure for your pets.
+                </li>
+                <li><strong>Photos</strong> — optionally, when adding or editing a pet profile. Photos are uploaded and stored on our servers. We access your photo library only when you explicitly initiate a photo upload.</li>
+            </ul>
+            <p>We do not collect your location, contacts, microphone access, or any data from Apple HealthKit.</p>
+        </div>
+
+        <div class="section">
+            <h2>How We Use Your Information</h2>
+            <p>We use the data you provide solely to operate Furrda:</p>
+            <ul>
+                <li>Display your pet's health history and trends within the app.</li>
+                <li>Generate insights and "Heads Up" notices based on your logs (e.g., patterns in appetite, hydration,
+                    or bathroom habits).</li>
+                <li>Remind you of scheduled medications.</li>
+                <li>Keep your data synced across devices when you sign in.</li>
+            </ul>
+            <p>We do not use your data for advertising, behavioural profiling, or any purpose beyond delivering the
+                features of Furrda.</p>
+        </div>
+
+        <div class="section">
+            <h2>Data Storage and Security</h2>
+            <p>Your data is stored on servers provided by <strong>Supabase</strong>, a cloud database platform. Data is
+                encrypted in transit (TLS) and at rest. Access is protected by row-level security policies — your data
+                is only accessible to your account.</p>
+            <p>Apple Sign In tokens are managed by Apple and Supabase's auth system. We never see or store your Apple ID
+                password.</p>
+        </div>
+
+        <div class="section">
+            <h2>Third-Party Services</h2>
+            <p>Furrda uses the following third-party services:</p>
+            <ul>
+                <li><strong>Supabase</strong> — database, authentication, and file storage. <a
+                        href="https://supabase.com/privacy" target="_blank">Supabase Privacy Policy</a>.</li>
+                <li><strong>Apple Sign In</strong> — account authentication. <a
+                        href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a>.</li>
+            </ul>
+            <p>We do not share your data with any other third parties, analytics providers, or advertising networks.</p>
+        </div>
+
+        <div class="section">
+            <h2>What We Don't Do</h2>
+            <ul>
+                <li>We do not sell your data — ever.</li>
+                <li>We do not share your pet's health information with veterinarians, insurers, or any other
+                    organisations without your explicit action.</li>
+                <li>We do not use your data to train AI or machine learning models.</li>
+                <li>We do not show you ads.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Deleting Your Data</h2>
+            <p>You can delete all of your data at any time from within the app:</p>
+            <ul>
+                <li><strong>Delete a pet</strong> — go to Profile → your pet → Remove Pet. This permanently deletes the
+                    pet's profile, all health logs, medications, and any uploaded photos associated with that pet.</li>
+                <li><strong>Delete your account</strong> — go to Profile → Account → Delete account. This permanently
+                    and irreversibly deletes your account, all pet profiles, all health logs, all medications, and all
+                    photos stored on our servers. Your Apple Sign In association is also removed.</li>
+            </ul>
+            <p>Deletion is permanent. We do not retain backups of deleted accounts.</p>
+        </div>
+
+        <div class="section">
+            <h2>Children's Privacy</h2>
+            <p>Furrda is not directed at children under 13 and we do not knowingly collect personal information from
+                anyone under 13. If you believe a child has provided us with personal information, please contact us and
+                we will delete it promptly.</p>
+        </div>
+
+        <div class="section">
+            <h2>Changes to This Policy</h2>
+            <p>If we make material changes to this Privacy Policy, we will update the effective date above. Continued
+                use of Furrda after any changes constitutes your acceptance of the updated policy.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact</h2>
+            <p>Questions about this policy or how we handle your data? Reach out at <a
+                    href="mailto:zwkdevvv@gmail.com">zwkdevvv@gmail.com</a>.</p>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Furrda. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
